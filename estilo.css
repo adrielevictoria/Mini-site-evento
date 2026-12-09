@@ -1,0 +1,533 @@
+/* Importação da fonte editorial Cormorant Garamond do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap');
+
+/* Aplica a fonte serifada elegante apenas nos títulos principais */
+h1, h2, h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+/* Remove margens e preenchimentos padrão dos navegadores e ajusta o cálculo de largura */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Define a base clara (#FFFFFF) para manter a leitura leve e confortável */
+body {
+    background-color: #FFFFFF;
+    color: #4B0082;
+    font-family: Georgia, 'Times New Roman', serif;
+    line-height: 1.6;
+}
+
+/* CABEÇALHO E MENU DE NAVEGAÇÃO*/
+.cabecalho {
+    background-color: #4B0082;
+    padding: 20px 6%;
+    /* Flexbox alinha a logo à esquerda e o menu de navegação à direita */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #FFD700;
+}
+
+.logo h1 {
+    color: #FFFFFF;
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+.logo p {
+    color: #FFDF00;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Organiza os links do menu lado a lado com espaçamento uniforme */
+.menu {
+    display: flex;
+    gap: 28px;
+}
+
+.menu a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    padding-bottom: 4px;
+    /* Borda inferior transparente evita que o texto "pule" quando passar o mouse */
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #FFDF00;
+    border-bottom: 2px solid #FFDF00;
+}
+
+/* BANNER PRINCIPAL */
+.banner {
+    /* Degradê suave do branco pra o lilás claro */
+    background: linear-gradient(135deg, #FFFFFF 0%, #F4EAFC 100%);
+    border-bottom: 2px solid #DBBBF5;
+    padding: 70px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    /* Permite que as colunas quebrem uma abaixo da outra em telas menores */
+    flex-wrap: wrap;
+}
+
+.banner-texto {
+    flex: 1;
+    min-width: 300px;
+}
+
+/* Tag com data e local do evento */
+.data-local {
+    display: inline-block;
+    background-color: #FFFFFF;
+    color: #7D49AA;
+    border: 1px solid #DBBBF5;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.banner-texto h2 {
+    color: #4B0082;
+    font-size: 38px;
+    line-height: 1.25;
+    margin-bottom: 18px;
+}
+
+.descricao-banner {
+    font-size: 18px;
+    color: #3a2352;
+    margin-bottom: 28px;
+    max-width: 540px;
+}
+
+/* Container da ilustração principal do evento */
+.banner-imagem {
+    flex: 1;
+    min-width: 280px;
+    text-align: center;
+}
+
+/* Moldura arredondada com borda dourada e sombra suave */
+.banner-imagem img {
+    width: 100%;
+    max-width: 430px;
+    border-radius: 20px;
+    border: 3px solid #FFD700;
+    box-shadow: 0 10px 28px rgba(75, 0, 130, 0.14);
+}
+
+/* Botão principal */
+.botao {
+    display: inline-block;
+    background-color: #FFD700;
+    color: #4B0082;
+    padding: 14px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    box-shadow: 0 4px 12px rgba(75, 0, 130, 0.15);
+    transition: 0.3s;
+}
+
+/* Efeito de subir suave quando passa o cursor sobre o botão */
+.botao:hover {
+    background-color: #FFDF00;
+    transform: translateY(-2px);
+}
+
+/* SEÇÃO SOBRE O EVENTO */
+.sobre {
+    background-color: #FFFFFF;
+    padding: 70px 8%;
+}
+
+.sobre-conteudo {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    flex-wrap: wrap;
+}
+
+.sobre-texto {
+    flex: 1.2;
+    min-width: 300px;
+}
+
+.sobre-texto h2 {
+    color: #4B0082;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.sobre-texto p {
+    color: #3a2352;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+/* Cartão lateral destacado para a lista de atrações */
+.cartao-atracoes {
+    flex: 1;
+    min-width: 290px;
+    background-color: #F7F0FC;
+    border: 2px solid #DBBBF5;
+    border-top: 5px solid #7D49AA;
+    border-radius: 18px;
+    padding: 28px 32px;
+    box-shadow: 0 6px 18px rgba(75, 0, 130, 0.08);
+}
+
+.cartao-atracoes h3 {
+    color: #4B0082;
+    font-size: 21px;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.lista-atracoes {
+    padding-left: 20px;
+    color: #4B0082;
+    line-height: 2;
+    font-size: 16px;
+}
+
+/* CARTÕES INFORMATIVOS EM ARCO */
+.informacoes {
+    background-color: #F4EAFC;
+    border-top: 1px solid #DBBBF5;
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.informacoes h2 {
+    color: #4B0082;
+    margin-bottom: 40px;
+    font-size: 30px;
+}
+
+/* Alinha os 3 cartões horizontalmente com quebra automática */
+.cards-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+
+/* Cartão em formato de arco (cantos superiores bem arredondados) */
+.cartao-arco {
+    background-color: #4B0082;
+    border: 2px solid #FFD700;
+    border-radius: 140px 140px 20px 20px;
+    padding: 45px 26px 32px;
+    width: 280px;
+    box-shadow: 0 8px 22px rgba(75, 0, 130, 0.2);
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+/* Muda pra o roxo médio (#7D49AA) e levanta o cartão no hover */
+.cartao-arco:hover {
+    transform: translateY(-5px);
+    background-color: #7D49AA;
+}
+
+.cartao-arco h3 {
+    color: #FFD700;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+/* Linha decorativa dourada embaixo do título do cartão */
+.linha-dourada {
+    border: none;
+    height: 2px;
+    background-color: #FFD700;
+    width: 60%;
+    margin: 0 auto 16px;
+}
+
+.cartao-arco p {
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.cartao-arco span {
+    display: block;
+    color: #DBBBF5;
+    font-size: 14px;
+}
+
+/* RODAPÉ */
+.rodape {
+    background-color: #4B0082;
+    border-top: 3px solid #FFD700;
+    padding: 26px 6%;
+    text-align: center;
+    color: #DBBBF5;
+    font-size: 15px;
+}
+
+.rodape strong {
+    color: #FFFFFF;
+}
+
+/* Estilo do link externo */
+.rodape a {
+    color: #FFDF00;
+    text-decoration: underline;
+}
+
+.rodape a:hover {
+    color: #FFFFFF;
+}
+
+/* PÁGINA DE PROGRAMAÇÃO */
+.intro-programacao {
+    background-color: #F4EAFC;
+    border-bottom: 1px solid #DBBBF5;
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.intro-programacao h2 {
+    color: #4B0082;
+    font-size: 32px;
+    margin-bottom: 16px;
+}
+
+.intro-programacao p {
+    max-width: 720px;
+    margin: 0 auto 26px;
+    font-size: 18px;
+    color: #3a2352;
+    line-height: 1.8;
+}
+
+.secao-tabela {
+    background-color: #FFFFFF;
+    padding: 60px 6% 80px;
+    text-align: center;
+}
+
+.secao-tabela h2 {
+    color: #4B0082;
+    font-size: 30px;
+    margin-bottom: 45px;
+}
+
+/* Empilha verticalmente os 4 blocos de dias do evento */
+.grade-dias {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    max-width: 960px;
+    margin: 0 auto 45px;
+}
+
+/* Bloco individual de cada dia com topo arredondado */
+.cartao-dia-arco {
+    background-color: #FFFFFF;
+    border: 2px solid #FFD700;
+    border-radius: 40px 40px 18px 18px;
+    box-shadow: 0 8px 22px rgba(75, 0, 130, 0.08);
+    /* Garante que o conteúdo interno respeite o arredondamento das bordas */
+    overflow: hidden;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.cartao-dia-arco:hover {
+    transform: translateY(-3px);
+    border-color: #7D49AA;
+}
+
+/* Barra superior de identificação do dia e tema */
+.cabecalho-dia {
+    background: linear-gradient(135deg, #4B0082 0%, #7D49AA 100%);
+    color: #FFFFFF;
+    padding: 22px 20px;
+    border-bottom: 3px solid #FFD700;
+}
+
+.cabecalho-dia span {
+    display: block;
+    color: #FFDF00;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 4px;
+}
+
+.cabecalho-dia h3 {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Estilização da tabela de horários dentro de cada dia */
+.tabela-dia {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.tabela-dia th {
+    background-color: #F7F0FC;
+    color: #4B0082;
+    font-size: 16px;
+    padding: 12px 20px;
+    border-bottom: 1px solid #DBBBF5;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.tabela-dia td {
+    padding: 16px 20px;
+    color: #3a2352;
+    border-bottom: 1px solid #F0E6F7;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+/* Remove a borda inferior da última linha pra evitar linha dupla na borda do cartão */
+.tabela-dia tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Coluna de horários com largura fixa e sem quebra de linha */
+.tabela-dia td:first-child {
+    font-weight: bold;
+    color: #7D49AA;
+    white-space: nowrap;
+    width: 180px;
+}
+
+/* Coluna de local/responsável */
+.tabela-dia td:last-child {
+    color: #4B0082;
+    font-weight: 500;
+}
+
+/* Efeito zebrado alternando linhas pares com lilás bem claro */
+.tabela-dia tbody tr:nth-child(even) {
+    background-color: #F7F0FC;
+}
+
+/* Destaca a linha inteira em lilás ao passar o mouse */
+.tabela-dia tbody tr:hover {
+    background-color: #DBBBF5;
+}
+
+/* Espaçamento e botão de retorno à página inicial */
+.voltar-box {
+    margin-top: 30px;
+}
+
+.botao-secundario {
+    display: inline-block;
+    background-color: #7D49AA;
+    color: #FFFFFF;
+    padding: 14px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    transition: 0.3s;
+    box-shadow: 0 4px 12px rgba(125, 73, 170, 0.2);
+}
+
+.botao-secundario:hover {
+    background-color: #4B0082;
+    color: #FFDF00;
+    transform: translateY(-2px);
+}
+
+/* RESPONSIVIDADE */
+
+/* Ajustes para telas de smartphones (até 600px de largura) */
+@media (max-width: 600px) {
+    /* Empilha a logo acima do menu e centraliza os itens */
+    .cabecalho {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .menu {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .intro-programacao {
+        padding: 40px 6%;
+    }
+
+    .secao-tabela {
+        padding: 40px 4%;
+    }
+
+    .grade-dias {
+        gap: 25px;
+    }
+
+    /* Reduz espaçamentos e fontes da tabela para caber melhor no celular */
+    .tabela-dia th,
+    .tabela-dia td {
+        padding: 10px 8px;
+        font-size: 13px;
+    }
+
+    .tabela-dia td:first-child {
+        width: auto;
+        white-space: normal;
+    }
+
+    .cabecalho-dia h3 {
+        font-size: 19px;
+    }
+
+    /* Ativa rolagem horizontal na tabela caso a tela seja muito estreita */
+    .tabela-responsiva {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    .tabela-dia {
+        min-width: 650px;
+    }
+}
+
+/* Ajustes pra tablets (entre 601px e 900px) */
+@media (min-width: 601px) and (max-width: 900px) {
+    .cabecalho {
+        padding: 18px 4%;
+    }
+
+    .banner,
+    .sobre {
+        padding: 50px 5%;
+    }
+
+    .cartao-dia-arco {
+        max-width: 100%;
+    }
+}
